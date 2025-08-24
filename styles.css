@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background: #f4f4f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+}
+header {
+  background: #0077b6;
+  color: white;
+  padding: 1rem;
+  width: 100%;
+  text-align: center;
+  font-size: 1.4rem;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  margin: 1rem;
+}
+nav button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0096c7;
+  color: white;
+}
+nav button.active {
+  background: #023e8a;
+}
+section {
+  display: none;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+  margin-top: 1rem;
+}
+section.active {
+  display: block;
+}
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.stopwatch-display {
+  font-size: 2rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+.stopwatch-buttons button {
+  margin: 0 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0096c7;
+  color: white;
+}
+
+/* Calculator */
+.calc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#calc-display {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.5rem;
+  text-align: right;
+  margin-bottom: 10px;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.buttons button {
+  padding: 15px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #0096c7;
+  color: white;
+  cursor: pointer;
+}
+.buttons button:hover {
+  background: #023e8a;
+}
