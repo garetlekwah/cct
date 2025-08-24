@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All-in-One Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>All-in-One Tools</header>
+  <nav>
+    <button id="btnConverter" class="active">Currency Converter</button>
+    <button id="btnStopwatch">Stopwatch</button>
+    <button id="btnCalculator">Calculator</button>
+  </nav>
+
+  <!-- Currency Converter -->
+  <section id="converter" class="active">
+    <h2>Currency Converter</h2>
+    <input type="number" id="amount" placeholder="Enter amount" />
+    <select id="fromCurrency"></select>
+    <select id="toCurrency"></select>
+    <button onclick="convertCurrency()">Convert</button>
+    <h3 id="result"></h3>
+  </section>
+
+  <!-- Stopwatch -->
+  <section id="stopwatch">
+    <h2>Stopwatch</h2>
+    <div class="stopwatch-display" id="display">00:00:00</div>
+    <div class="stopwatch-buttons">
+      <button onclick="startStopwatch()">Start</button>
+      <button onclick="pauseStopwatch()">Pause</button>
+      <button onclick="resetStopwatch()">Reset</button>
+    </div>
+  </section>
+
+  <!-- Calculator -->
+  <section id="calculator">
+    <h2>Calculator</h2>
+    <div class="calc">
+      <input type="text" id="calc-display" readonly>
+      <div class="buttons">
+        <button onclick="press('7')">7</button>
+        <button onclick="press('8')">8</button>
+        <button onclick="press('9')">9</button>
+        <button onclick="press('/')">÷</button>
+        <button onclick="press('4')">4</button>
+        <button onclick="press('5')">5</button>
+        <button onclick="press('6')">6</button>
+        <button onclick="press('*')">×</button>
+        <button onclick="press('1')">1</button>
+        <button onclick="press('2')">2</button>
+        <button onclick="press('3')">3</button>
+        <button onclick="press('-')">−</button>
+        <button onclick="press('0')">0</button>
+        <button onclick="press('.')">.</button>
+        <button onclick="calculate()">=</button>
+        <button onclick="press('+')">+</button>
+        <button onclick="clearCalc()">C</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
